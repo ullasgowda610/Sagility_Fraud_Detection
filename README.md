@@ -1,8 +1,6 @@
 # Healthcare Provider Fraud Detection System
-
-This project is a Machine Learning-based application developed for the Sagility Healthcare Fraud Detection Case Study.
-
-The objective of this project is to identify potentially fraudulent healthcare providers using historical insurance claim data.
+This project is a Machine Learning-based application developed to
+detect fraudulent healthcare providers using healthcare insurance claim data.
 
 ## Features
 
